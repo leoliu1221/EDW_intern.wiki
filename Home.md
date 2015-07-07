@@ -12,7 +12,6 @@ Match pass1 and pass2.
 ## More stuff can be found in our code. 
 It gets a little bit more complicated than that, but above is the basic workflow. We dont just use paragraphs -- we used line number, used actual word position, combined line number with word position, used surrounding text etc. 
 
-## The input file format should be a csv file 
+## The input file format should be a csv file.
 Column format: 
 > Patient_id|"First_diagnosis_date"|"Physician_note_date"|"Physician_note"|"Pathology_note_date"|"Pathology_note"	
-There can be line breaks etc in those notes. 
